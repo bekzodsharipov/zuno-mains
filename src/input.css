@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "Bebas Neue Cyrillic";
+    src: url("../public/font/bebasneuecyrillic.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@theme {
+    --font-bebas: "Bebas Neue Cyrillic", sans-serif;
+    --font-martian: "Martian Mono", monospace;
+    --font-montserrat: "Montserrat", sans-serif;
+    --color-primary: #FFFFFF33;
+    --color-grows: #FFFFFF33;
+    --color-grow: #FFFFFF99;
+    --color-secondary: #8ADAFE;
+
+    --leading-line: 100%;
+    --leading-lines: 110%;
+    --line-120: 120%;
+
+    --backdrop-blur-16-7: 16.7px;
+}

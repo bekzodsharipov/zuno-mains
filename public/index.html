@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/output.css">
+    <style>
+        @font-face {
+            font-family: "Bebas Neue Cyrillic";
+            src: url("./font/bebasneuecyrillic.ttf");
+            font-weight: 400;
+        }
+
+        .font-face {
+            font-family: "Bebas Neue Cyrillic";
+        }
+    </style>
+</head>
+
+<body>
+
+    <div
+        style="background-image: url(./images/hero-bg.png); background-repeat: no-repeat; background-position: center; background-size: cover; background-position: center;">
+        <section class="xl:pb-74.25 pb-14">
+            <div
+                class="max-w-455 mx-auto flex flex-col xl:flex-row items-start justify-center xl:justify-between relative text-center xl:text-start px-3">
+                <div class="pt-8 md:pt-15 xl:pt-20 relative z-15  items-center justify-center mx-auto">
+                    <a href="#" class="mx-auto flex items-center justify-center xl:justify-start">
+                        <img class=" mb-10 md:mb-20 xl:mb-26.5 md:max-w-34 max-w-17" src="./images/hero-logo.svg"
+                            alt="header-logo">
+                    </a>
+
+                    <h1
+                        class="text-5xl md:text-7xl xl:text-8xl xl:text-[140px] leading-line font-normal font-bebas text-white mb-0 xl:mb-8 uppercase">
+                        Умный
+                        контент.
+                        <span class="text-secondary">сильный результат.</span>
+                    </h1>
+
+                    <div
+                        class="bg-primary rounded-2xl py-6 pl-6 pr-1 max-w-154 hidden xl:block backdrop-blur-[106.70000076293945px]">
+                        <p class="text-[32px] text-white w-full font-normal font-martian leading-lines uppercase">
+                            ИИ творит, а мы доводим <br> до идеала. Сайты, соцсети, рассылки — вы везде
+                            <span class="relative text-white drop-shadow-[0_0_15px_rgba(255,0,255,0.8)]">
+                                ярче
+                            </span>
+                        </p>
+                    </div>
+                    <div class="block xl:hidden">
+                        <div class="max-w-255 w-full relative z-10">
+                            <img src="./images/hero-images.png" alt="hero images">
+                        </div>
+                        <div
+                            class="bg-primary rounded-2xl py-4 md:py-6 pl-4 md:pl-6 pr-1 mx-auto  max-w-100 xs:max-w-154 -mt-10 z-999 backdrop-blur-16-7 ">
+                            <p
+                                class="text-base md:text-2xl xl:text-[32px] text-white w-full font-normal font-martian leading-line-120 md:leading-lines uppercase">
+                                ИИ
+                                творит, а мы доводим
+                                до идеала. Сайты, соцсети, рассылки — вы везде <span
+                                    class="drop-shadow-[0_0_15px_rgba(255,0,255,0.8)]">ярче</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="max-w-255 w-full relative z-10 hidden xl:block">
+                    <img src="./images/hero-images.png" alt="hero images">
+                </div>
+
+
+            </div>
+
+            <div
+                class="group  bg-primary hover:bg-white cursor-pointer absolute right-43 z-10 top-215 border border-grows rounded-full p-7 hidden xl:block backdrop-blur-16-7 ">
+                <svg width="40" height="41" viewBox="0 0 40 41" xmlns="http://www.w3.org/2000/svg"
+                    class="text-white transition-all duration-500 ease-in-out transform group-hover:text-[#194AE9] ">
+                    <g clip-path="url(#clip0_2039_12)">
+                        <path
+                            d="M16.484 12.6091C7.43766 12.6091 7.6818e-07 18.83 7.6818e-07 26.4768C7.6818e-07 29.5334 1.18563 32.6399 3.35992 35.0476L0.289532 38.5563C0.141297 38.7257 0.0450696 38.9342 0.0123937 39.1569C-0.0202823 39.3795 0.0119811 39.6069 0.105313 39.8117C0.198173 40.0167 0.348162 40.1907 0.537322 40.3127C0.726482 40.4346 0.946793 40.4995 1.17188 40.4995H17.6559C24.3352 40.4995 32.968 34.748 32.968 26.4768C32.968 18.83 25.5303 12.6091 16.484 12.6091ZM9.37477 28.6248C8.08274 28.6248 7.03109 27.573 7.03109 26.2811C7.03109 24.9891 8.08281 23.9374 9.37477 23.9374C10.6667 23.9374 11.7184 24.9891 11.7184 26.2811C11.7185 27.573 10.6668 28.6248 9.37477 28.6248ZM16.484 28.6248C15.192 28.6248 14.1403 27.573 14.1403 26.2811C14.1403 24.9891 15.192 23.9374 16.484 23.9374C17.7759 23.9374 18.8277 24.9891 18.8277 26.2811C18.8277 27.573 17.776 28.6248 16.484 28.6248ZM23.5932 28.6248C22.3012 28.6248 21.2495 27.573 21.2495 26.2811C21.2495 24.9891 22.3013 23.9374 23.5932 23.9374C24.8852 23.9374 25.9369 24.9891 25.9369 26.2811C25.9369 27.573 24.8852 28.6248 23.5932 28.6248Z"
+                            fill="currentColor" />
+                        <path
+                            d="M39.7163 24.3457L36.9573 21.1266C38.9267 18.9042 39.9991 16.1942 39.9991 13.3906C39.999 6.28282 33.1648 0.500244 24.765 0.500244C17.1693 0.500244 10.7161 5.23376 9.57666 11.3948C11.696 10.6746 14.0728 10.2652 16.484 10.2652C26.746 10.2652 35.177 17.4328 35.3003 26.2809H38.8272C39.8282 26.2809 40.3658 25.1022 39.7163 24.3457Z"
+                            fill="currentColor" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_2039_12">
+                            <rect width="40" height="40" fill="white" transform="translate(0 0.5)" />
+                        </clipPath>
+                    </defs>
+                </svg>
+            </div>
+
+        </section>
+    </div>
+
+
+    <div
+        style="background-image: url(./images/bacrounds.png); background-repeat: no-repeat; background-position: center; background-size: cover; background-position: center;">
+        <section class="pb-17.5 lg:pb-25 relative">
+            <img class="absolute left-0 -top-5 xl:-top-20 max-w-40 xs:max-w-60 md:max-w-100 xl:max-w-500 -mb-20"
+                src="./images/about-img.png" alt="images">
+            <div class="max-w-400 mx-auto flex flex-col xl:flex-row items-center justify-between relative">
+
+                <div class="px-3 relative z-10 max-w-250 ml-auto">
+                    <h2
+                        class="text-5xl md:text-[70px] xl:text-[100px] font-normal font-bebas leading-line text-white text-center xl:text-right mb-10 md:mb-14">
+                        о студии
+                    </h2>
+                    <div class="max-w-197.5 w-full">
+                        <p
+                            class="text-lg md:text-2xl xl:text-[32px] font-normal font-martian uppercase leading-line-120 text-white text-center xl:text-right">
+                            Создаём контент спомощью ИИ
+                            под присмотром профессиональных авторов, копирайтеров и дизайнеров. Полная
+                            стратегия, которая захватывает внимание, усиливает вовлечённость и делает ваш бренд
+                            заметным,
+                            обсуждаемым и запоминающимся
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div
+        style="background-image: url(./images/bg.png); background-size: cover; background-repeat: no-repeat; background-position: center;">
+        <section class="pt-15 lg:pl-25 pb-20 lg:pb-37">
+            <div class="max-w-368 mx-auto text-white px-5">
+                <h2
+                    class="text-[40px] md:text-7xl lg:text-[100px] text-center lg:text-start font-normal leading-line uppercase mb-5 font-bebas">
+                    Что мы создаем?
+                </h2>
+
+                <div class="flex max-xl:flex-wrap items-center justify-center gap-10 md:gap-15 lg:gap-20">
+                    <div class="max-w-107 w-full">
+                        <div
+                            class="text-center border border-grow backdrop-blur-16-7  max-w-107 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Контент для сайтов</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6">
+                            <p class="text-base md:text-lg font-normal font-martian leading-line uppercase">
+                                читают с
+                                первой
+                                строки</p>
+                        </div>
+                        <div class="mb-10 md:mb-0 lg:mb-15 h-34 mx-auto -mt-18 w-0.75 bg-[repeating-linear-gradient(to_bottom,rgba(255,255,255,1),rgba(255,255,255,1)_6px,rgba(255,255,255,0)_6px,rgba(255,255,255,0)_12px)]"></div>
+
+
+                        <h4
+                            class="text-base md:text-lg text-center lg:text-start font-normal leading-line font-martian uppercase max-w-107.25 w-full">
+                            Статьи, новости, идеи, тренды — истории, которые привлекают внимание и заставляют
+                            возвращаться за новым</h4>
+                    </div>
+                    <div class="max-w-107 w-full">
+                        <div
+                            class="text-center border border-grow backdrop-blur-16-7  mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                глубокий контент</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6">
+                            <p class="text-base md:text-lg font-normal font-martian leading-line uppercase">
+                                Факты,
+                                которые
+                                говорят</p>
+                        </div>
+                        <div
+                            class=" mt-10 mx-auto w-0.75 h-40 ">
+                        </div>
+                        <div class="mb-10 md:mb-0 lg:mb-15 h-34 mx-auto -mt-58 w-0.75 bg-[repeating-linear-gradient(to_bottom,rgba(255,255,255,1),rgba(255,255,255,1)_6px,rgba(255,255,255,0)_6px,rgba(255,255,255,0)_12px)]"></div>
+
+                        <h4
+                            class="text-base md:text-lg text-center lg:text-start font-normal leading-line font-martian uppercase max-w-107.25 w-full">
+                            Исследования, аналитика, кейсы и научные работы. Всё проверено экспертами и подано так,
+                            чтобы реально давать понимание</h4>
+                    </div>
+                    <div class="max-w-123 w-full -mb-5">
+                        <div
+                            class="text-center border border-grow max-w-123 w-full backdrop-blur-16-7  mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal leading-line mb mb-1-6 whitespace-nowrap font-bebas">
+                                соцсети и нейродизайн</h3>
+                            <hr class="max-w-107 w-full mb-4 md:mb-6">
+                            <p class="text-base md:text-lg font-normal font-martian leading-line uppercase">
+                                Привлекает,
+                                вовлекает, обсуждают</p>
+                        </div>
+                        <div class="mb-10 md:mb-0 lg:mb-15 h-34 mx-auto -mt-11.5 w-0.75 bg-[repeating-linear-gradient(to_bottom,rgba(255,255,255,1),rgba(255,255,255,1)_6px,rgba(255,255,255,0)_6px,rgba(255,255,255,0)_12px)]"></div>
+                        <h4
+                            class="text-base md:text-lg text-center lg:text-start font-normal leading-line font-martian uppercase max-w-127.25 w-full">
+                            Креативные посты, визуальное оформление и адаптация под платформы. Контент, который
+                            стимулирует активность аудитории и удерживает внимание</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="pb-17.5 lg:pb-37.5">
+            <div class="max-w-385 mx-auto flex flex-col items-center justify-center px-5">
+                <h2
+                    class=" lg:ml-auto max-w-235 lg:whitespace-nowrap text-white text-center lg:text-start text-[40px] md:text-5xl lg:text-7xl xl:text-[100px] font-normal leading-line uppercase font-bebas mb-10 lg:mb-14 ">
+                    за кулисами наших
+                    проектов</h2>
+                <div class="text-white lg:ml-auto mb-8 lg:mb-14">
+                    <div class="">
+                        <h3
+                            class="text-3xl md:text-5xl lg:text-[56px] font-normal text-center lg:text-start leading-line mb-2 md:mb-6 font-bebas uppercase">
+                            Сайт</h3>
+                        <p
+                            class="text-base lg:text-lg font-normal uppercase font-martian leading-line mb-4 md:mb-6 lg:mb-8 text-center lg:text-start">
+                            Экопортал, который дышит</p>
+
+                        <div class="flex flex-col lg:flex-row items-center gap-15.5 max-w-235 w-full">
+                            <div
+                                class="flex items-center justify-center lg:justify-start gap-3.5 lg:gap-5 w-full -mb-6 lg:mb-0">
+                                <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img6.png"
+                                    alt="project-img">
+                                <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img5.png"
+                                    alt="project-img">
+                            </div>
+                            <div class="max-w-117 w-full">
+                                <h3
+                                    class="text-base lg:text-lg font-normal text-center lg:text-start mb-6 lg:mb-45.5 leading-line uppercase font-martian ">
+                                    Каждая публикация, каждая статья — живой контент, который делает портал
+                                    интересным и возвращает аудиторию снова и снова</h3>
+                                <button
+                                    class="w-full md:max-w-25 bg-white items-center flex justify-center lg:justify-start mr-auto max-lg:mx-auto border border-grow backdrop-blur-[16.700000762939453px] rounded-2xl font-bebas text-[#194AE9] px-4 py-2 cursor-pointer hover:bg-primary hover:text-white transition-all duration-500 ease-in-out transform">Посмотреть</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-white lg:mr-auto mb-8 lg:mb-14 lg:pl-15">
+                    <h3
+                        class="text-3xl md:text-5xl lg:text-[56px] font-normal text-center lg:text-start leading-line mb-2 md:mb-6 font-bebas uppercase">
+                        telegram</h3>
+                    <p
+                        class="text-base lg:text-lg font-normal uppercase font-martian leading-line mb-4 md:mb-6 lg:mb-8 text-center lg:text-start">
+                        Канал, который вовлекает</p>
+
+                    <div class="flex flex-col lg:flex-row items-center gap-15.5 max-w-235 w-full">
+                        <div
+                            class="flex items-center justify-center lg:justify-start gap-3.5 lg:gap-5 w-full -mb-6 lg:mb-0">
+                            <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img4.png" alt="project-img">
+                            <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img3.png" alt="project-img">
+                        </div>
+                        <div class="max-w-117 w-full">
+                            <h3
+                                class="text-base lg:text-lg font-normal text-center lg:text-start mb-6 lg:mb-45.5 leading-line uppercase font-martian ">
+                                Публикации, за которыми следят и обсуждают. Мы превращаем Telegram-канал в место, где
+                                пользователи живут игрой и идеями</h3>
+                            <button
+                                class="w-full md:max-w-25 bg-white items-center flex justify-center lg:justify-start mr-auto max-lg:mx-auto border border-grow backdrop-blur-[16.700000762939453px] rounded-2xl font-bebas text-[#194AE9] px-4 py-2 cursor-pointer hover:bg-primary hover:text-white transition-all duration-500 ease-in-out transform">Посмотреть</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-white lg:ml-auto">
+                    <h3
+                        class="text-3xl md:text-5xl lg:text-[56px] font-normal text-center lg:text-start leading-line mb-2 md:mb-6 font-bebas uppercase">
+                        Instagram</h3>
+                    <p
+                        class="text-base lg:text-lg font-normal uppercase font-martian leading-line mb-4 md:mb-6 lg:mb-8 text-center lg:text-start">
+                        Лента и сторис, которые цепляют</p>
+
+                    <div class="flex flex-col lg:flex-row items-center gap-15.5 max-w-235 w-full">
+                        <div
+                            class="flex items-center justify-center lg:justify-start gap-3.5 lg:gap-5 w-full -mb-6 lg:mb-0">
+                            <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img2.png" alt="project-img">
+                            <img class="max-w-38 md:max-w-52 w-full" src="./images/project-img1.png" alt="project-img">
+                        </div>
+                        <div class="max-w-117 w-full">
+                            <h3
+                                class="text-base lg:text-lg font-normal text-center lg:text-start mb-6 lg:mb-45.5 leading-line uppercase font-martian ">
+                                Визуальный контент и сторис, которые ловят взгляд, удерживают внимание и делают бренд
+                                заметным в ленте</h3>
+                            <button
+                                class="w-full md:max-w-25 bg-white items-center flex justify-center lg:justify-start mr-auto max-lg:mx-auto border border-grow backdrop-blur-[16.700000762939453px] rounded-2xl font-bebas text-[#194AE9] px-4 py-2 cursor-pointer hover:bg-primary hover:text-white transition-all duration-500 ease-in-out transform">Посмотреть</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="pb-17.5 lg:pb-37.5">
+            <div class="max-w-381 mx-auto text-white px-5">
+                <h2
+                    class="text-center lg:text-start text-[40px] md:text-5xl lg:text-7xl xl:text-[100px] font-bebas font-normal leading-line mb-10 lg:mb-14 uppercase">
+                    Команда проекта</h2>
+                <div class="mx-auto grid grid-cols-1 lg:grid-cols-3 grid-rows-1  items-center justify-between lg:gap-5">
+                    <div class="max-w-123 w-full mx-auto flex flex-col items-center justify-center"> <img
+                            class="max-w-80 md:max-w-123 w-full" src="./images/team-img(1).png" alt="team-img">
+                        <div
+                            class="text-center -mt-20 mx-auto border border-grow backdrop-blur-16-7  max-w-71 md:max-w-108 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Алексей</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6 h-0.5 ">
+                            <p
+                                class="text-base md:text-lg font-normal lg:whitespace-nowrap max-w-100 lg:max-w-150 font-martian leading-line uppercase">
+                                Копирайтер, эксперт по текстам</p>
+                        </div>
+                    </div>
+                    <div class="max-w-123 w-full mx-auto flex flex-col items-center justify-center row-span-2"><img
+                            class="max-w-80 md:max-w-123 w-full" src="./images/team-img(4).png" alt="team-img">
+                        <div
+                            class="text-center -mt-20 mx-auto border border-grow backdrop-blur-16-7  max-w-71 md:max-w-108 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Владимир</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6 h-0.5 ">
+                            <p
+                                class="text-base md:text-lg font-normal lg:whitespace-nowrap max-w-100 lg:max-w-150 font-martian leading-line uppercase">
+                                основатель, главный редактор</p>
+                        </div>
+                    </div>
+                    <div class="max-w-123 w-full mx-auto flex flex-col items-center justify-center"> <img
+                            class="max-w-80 md:max-w-123 w-full" src="./images/team-img(3).png" alt="team-img">
+                        <div
+                            class="text-center -mt-20 mx-auto border border-grow backdrop-blur-16-7  max-w-71 md:max-w-108 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Светлана</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6 h-0.5 ">
+                            <p
+                                class="text-base md:text-lg font-normal lg:whitespace-nowrap max-w-100 lg:max-w-150 font-martian leading-line uppercase">
+                                Маркетолог, SEO-аналитик</p>
+                        </div>
+                    </div>
+                    <div class="max-w-123 w-full mx-auto flex flex-col items-center justify-center"> <img
+                            class="max-w-80 md:max-w-123 w-full" src="./images/team-img(5).png" alt="team-img">
+                        <div
+                            class="text-center -mt-20 mx-auto border border-grow backdrop-blur-16-7  max-w-71 md:max-w-108 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Мария</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6 h-0.5 ">
+                            <p
+                                class="text-base md:text-lg font-normal lg:whitespace-nowrap max-w-100 lg:max-w-150 font-martian leading-line uppercase">
+                                Редактор и контент-менеджер</p>
+                        </div>
+                    </div>
+                    <div class="max-w-123 w-full mx-auto flex flex-col items-center justify-center"> <img
+                            class="max-w-80 md:max-w-123 w-full" src="./images/team-img(2).png" alt="team-img">
+                        <div
+                            class="text-center -mt-20 mx-auto border border-grow backdrop-blur-16-7  max-w-71 md:max-w-108 w-full mb-10 md:mb-20 lg:mb-25 flex flex-col items-center justify-center bg-primary rounded-2xl px-8 py-4 md:py-6">
+                            <h3
+                                class="text-[32px] md:text-[56px] font-normal whitespace-nowrap mb-1 leading-line font-bebas">
+                                Игорь</h3>
+                            <hr class="max-w-64 md:max-w-91 w-full mb-4 md:mb-6 h-0.5 ">
+                            <p
+                                class="text-base md:text-lg font-normal lg:whitespace-nowrap max-w-100 lg:max-w-150 font-martian leading-line uppercase">
+                                Дизайнер, отвечает за визуал</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-10 lg:pb-37.5">
+            <div class="max-w-326 mx-auto flex flex-col items-center justify-center px-5">
+                <h2
+                    class="text-center max-w-193 w-full text-white text-[40px] md:text-5xl lg:text-7xl xl:text-[100px] font-bebas font-normal leading-line mb-10 lg:mb-14 uppercase">
+                    Целая команда профи
+                    за цену кофе</h2>
+
+                <div class="flex max-lg:flex-wrap items-center gap-5 justify-center text-white">
+                    <div
+                        class="bg-primary border border-grow rounded-2xl py-4 lg:py-6 px-4 lg:px-8 max-w-102 w-full">
+                        <div class="mb-22 lg:mb-24 flex items-start justify-between">
+                            <h4 class="text-sm md:text-base lg:text-lg font-normal leading-line font-martian uppercase">
+                                Базовый</h4>
+                            <h3 class="text-[32px] lg:text-5xl font-normal leading-line font-bebas uppercase">$200/мес
+                            </h3>
+                        </div>
+                        <p class="text-base lg:text-lg font-normal leading-line font-martian uppercase mb-6">1 статья в
+                            день. Ваш сайт всегда живой и наполнен свежими идеями</p>
+                        <button
+                            class="bg-white border border-grow backdrop-blur-16-7  rounded-2xl text-2xl font-normal leading-line font-bebas text-[#194AE9] py-4 max-w-86 w-full cursor-pointer">Заказать</button>
+                    </div>
+                    <div
+                        class="bg-primary border border-grow rounded-2xl py-4 lg:py-6 px-4 lg:px-8 max-w-102 w-full">
+                        <div class="mb-17.25 lg:mb-19.5 flex items-start justify-between">
+                            <h4 class="text-sm md:text-base lg:text-lg font-normal leading-line font-martian uppercase">
+                                расширенный</h4>
+                            <h3 class="text-[32px] lg:text-5xl font-normal leading-line font-bebas uppercase">$300/мес
+                            </h3>
+                        </div>
+                        <p
+                            class="text-base lg:text-lg font-normal leading-line font-martian uppercase mb-6 max-w-86 w-full">
+                            2 публикации в день: утренняя новость и дневная статья. Держим интерес и вовлекаем аудиторию
+                        </p>
+                        <button
+                            class="bg-white border border-grow backdrop-blur-16-7  rounded-2xl text-2xl font-normal leading-line font-bebas text-[#194AE9] py-4 max-w-86 w-full cursor-pointer">Заказать</button>
+                    </div>
+                    <div
+                        class="bg-primary border border-grow rounded-2xl py-4 lg:py-6 px-4 lg:px-8 max-w-102 w-full">
+                        <div class="mb-24.75 lg:mb-27.5 flex items-start justify-between">
+                            <h4 class="text-sm md:text-base lg:text-lg font-normal leading-line font-martian uppercase">
+                                индивидуальный</h4>
+                        </div>
+                        <p class="text-base lg:text-lg font-normal leading-line font-martian uppercase mb-6">Ваш контент
+                            по вашим правилам. Всё обсуждается и подстраивается под бренд</p>
+                        <button
+                            class="bg-white border border-grow backdrop-blur-16-7  rounded-2xl text-2xl font-normal leading-line font-bebas text-[#194AE9] py-4 max-w-86 w-full cursor-pointer">Заказать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <footer class="pb-11 lg:pb-25">
+            <div class="max-w-390 mx-auto px-5 flex flex-col lg:flex-row items-center justify-between text-white">
+                <p class="text-lg font-montserrat mt-8 lg:mt-0 lg:text-2xl font-normal leading-line max-lg:order-2">© 2025 НейроКонтент
+                </p>
+                <a class="max-lg:order-1 mb-6" href="#">
+                    <img class="max-w-28 lg:max-w-34" src="./images/hero-logo.svg" alt="footer logo">
+                </a>
+                <div class="max-lg:order-1 ">
+                    <a class="flex items-center justify-center gap-2 mb-2" href="#">
+                        <p class="text-lg lg:text-2xl font-normal leading-line font-montserrat lg:ml-auto">+375 (29) 123-45-67</p>
+                        <img src="./images/footer-icon(1).svg" alt="footer icons">
+                    </a>
+                    <a class="flex items-center justify-center gap-2 mb-2" href="#">
+                        <p class="text-lg lg:text-2xl font-normal leading-line font-montserrat lg:ml-auto">@ToniumWorld</p>
+                        <img src="./images/footer-icon(2).svg" alt="footer icons">
+                    </a>
+                    <a class="flex items-center gap-2" href="#">
+                        <p class="text-lg lg:text-2xl font-normal leading-line font-montserrat">kiplingkarlos@gmail.com</p>
+                        <img src="./images/footer-icon(3).svg" alt="footer icons">
+                    </a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
